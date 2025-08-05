@@ -1,0 +1,161 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  padding: 20px;
+}
+
+.app {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff10;
+  border-radius: 16px;
+  padding: 30px 20px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.search {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search input {
+  flex: 1;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+.search button {
+  background-color: #00aaff;
+  color: #fff;
+  border: none;
+  padding: 0 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.search button:hover {
+  background-color: #0077cc;
+}
+
+.weather-card {
+  transition: 0.3s ease-in-out;
+}
+
+.weather-card img {
+  width: 100px;
+  margin: 15px 0;
+}
+
+.weather-card h2 {
+  font-size: 24px;
+}
+
+.weather-card p {
+  margin: 5px 0;
+  font-size: 18px;
+}
+
+.details {
+  margin-top: 10px;
+}
+
+.details p {
+  font-size: 16px;
+}
+
+.error-message {
+  background: rgba(255, 0, 0, 0.2);
+  padding: 12px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* RESPONSIVE DESIGN */
+@media screen and (max-width: 768px) {
+  .app {
+    padding: 24px 16px;
+  }
+
+  .search input {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .search button {
+    padding: 0 12px;
+  }
+
+  .weather-card h2 {
+    font-size: 20px;
+  }
+
+  .weather-card img {
+    width: 80px;
+  }
+
+  .weather-card p {
+    font-size: 16px;
+  }
+
+  .details p {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .search {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search input,
+  .search button {
+    width: 100%;
+    font-size: 16px;
+    padding: 14px;
+    border-radius: 10px;
+  }
+
+  .search button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-weight: bold;
+    background-color: #00aaff;
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease;
+  }
+
+  .search button:hover {
+    background-color: #0077cc;
+  }
+}
+
